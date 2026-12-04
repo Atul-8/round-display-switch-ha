@@ -1,0 +1,30 @@
+idf_component_register(
+    SRCS
+        "src/display_gc9a01.c"
+        "src/touch_chsc6x.c"
+        "src/config_nvs.c"
+        "src/zb_endpoint.c"
+        "src/radio_mux.c"
+        "src/captive_dns.c"
+        "src/mdns_min.c"
+        "src/cfg_web.c"
+    INCLUDE_DIRS "src"
+    REQUIRES
+        rd_interface
+        rd_core
+        rd_shared
+        esp_lcd
+        esp_lcd_gc9a01
+        esp_driver_spi
+        esp_driver_i2c
+        esp_driver_gpio
+        esp_driver_ledc
+        esp-zigbee-lib
+        nvs_flash
+        esp_timer
+        esp_partition
+        esp_wifi
+        esp_netif
+        esp_http_server
+)
+target_compile_options(${COMPONENT_LIB} PRIVATE -Wall -Wextra)

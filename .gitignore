@@ -1,0 +1,56 @@
+# .gitignore — ESP-IDF 工程
+
+# 构建产物
+build/
+build-*/
+build-vm/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock.bak
+
+# 缓存
+*.o
+*.a.bak
+.ccache/
+.cache/
+
+# 素材本地私有（版权未确认的第三方素材不入库）
+assets_local/
+*.anim
+build/anim.bin
+
+# 编辑器 / 系统
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# 本地环境实参（含内网地址/账号，禁止入库）
+.env
+*.local.md
+# 图片/素材不入库（体积大且版权待确认，本地保留即可）
+assets/
+docs/*.png
+docs/*.jpg
+docs/*.jpeg
+docs/*.gif
+docs/*.webp
+docs/*.bmp
+*.anim
+
+# Zigbee 预编译协议栈不随仓库分发（见 README「依赖」一节）
+components/esp-zigbee-lib/
+
+# exe 打包产物与 PyInstaller 中间文件
+dist/
+*.spec
+
+# 发布素材（随 release 附件走，不入库）
+build/release-assets/
+docs/素材/
+
+# 本地协调框架数据（含本机路径/角色记忆，不外发）
+.ai/
+third_party/

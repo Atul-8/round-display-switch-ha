@@ -1,0 +1,21 @@
+* text=auto
+
+# Shell scripts must stay LF (they run inside the Linux VM)
+*.sh text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+
+# C sources stay LF
+*.c text eol=lf
+*.h text eol=lf
+
+# Windows-side scripts keep CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+# Binary-ish assets
+*.bin binary
+*.a binary
+*.png binary
+*.gif binary
+*.qoi binary

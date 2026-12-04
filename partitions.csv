@@ -1,0 +1,7 @@
+# Name,   Type, SubType, Offset,   Size,     Flags
+# 8MB flash (ESP32-C5HR8). 素材分区独立，换动画只重烧 anim。
+nvs,      data, nvs,     0x9000,   0x6000,
+phy_init, data, phy,     0xf000,   0x1000,
+factory,  app,  factory, 0x10000,  0x300000,
+zb_fct,   data, fat,     0x310000, 0x1000,
+anim,     data, spiffs,  0x311000, 0x4EF000,

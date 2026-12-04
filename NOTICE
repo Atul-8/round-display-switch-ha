@@ -1,0 +1,54 @@
+NOTICE — third-party components
+
+This repository (round_display_switch_HA) is licensed under the MIT License
+(see LICENSE). It builds on and ships with the following third-party
+components, which remain under their own licenses.
+
+1. espressif/esp-zigbee-sdk — esp-zigbee-lib
+   - License: Apache License 2.0
+   - Source: https://github.com/espressif/esp-zigbee-sdk
+   - Usage: prebuilt Zigbee stack linked into the firmware.
+     NOT distributed with this repository; obtain it as described in README
+     ("Dependencies"). Only the esp32c5 target libraries are used.
+   - Required notice: keep the Apache-2.0 LICENSE and NOTICE from the component
+     when redistributing firmware or the component itself.
+
+2. espressif/esp-idf
+   - License: Apache License 2.0
+   - Source: https://github.com/espressif/esp-idf
+   - Usage: build framework, drivers, FreeRTOS, lwIP, VFS.
+
+3. espressif/esp-bsp — esp_lcd_gc9a01 (vendored component)
+   - License: Apache License 2.0
+   - Source: https://github.com/espressif/esp-bsp
+   - Usage: GC9A01 240x240 round panel driver (SPI).
+
+4. Python Pillow
+   - License: MIT-CMU (HPND-style)
+   - Usage: host application image decode, preview, palette quantization.
+
+5. pyserial
+   - License: BSD-3-Clause
+   - Usage: host application serial transport.
+
+6. NumPy
+   - License: BSD-3-Clause
+   - Usage: asset packer frame differencing / RLE.
+
+7. PyInstaller (build tool only, not linked into firmware)
+   - License: GPL-2.0-or-later WITH Bootloader-exception
+   - Usage: packages the host application into a single-file Windows exe.
+     The bootloader exception permits distributing the bundled application
+     under its own license (MIT here).
+
+8. Tkinter / Tcl-Tk (bundled into the exe)
+   - License: Tcl/Tk license (BSD-style)
+   - Usage: host application GUI toolkit.
+
+Character artwork, demo videos and animated GIFs
+   - Not covered by the MIT license, not part of this repository.
+   - See docs/ASSETS.md for provenance and handling rules.
+
+Firmware binaries redistributed by anyone must include this NOTICE (or an
+equivalent release note) together with the Apache-2.0 texts required by
+items 1-3.
